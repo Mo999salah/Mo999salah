@@ -1,9 +1,12 @@
 # Settings: https://github.com/pedrocatalao/github-cool-readme#settings
 user: Mo999salah
+show: [summary, languages]
 count:
   private: true
   orgs: true
 look:
   style: classic
-  color: github
+  color: cyan
+  animations: false
+  border: false
   background: none

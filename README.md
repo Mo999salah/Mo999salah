@@ -6,7 +6,7 @@
 
 I'm **Mohamad**, a frontend engineer building reliable, accessible products across web, mobile, and desktop, with a focus on Arabic and English interfaces.
 
-**[Portfolio](https://mohamadsala.me/en)** · **[LinkedIn](https://www.linkedin.com/in/mohamad-salah-4a6ab93a9/)** · **[Email](mailto:MohamadSalah@tuta.io)**
+**[Portfolio](https://mohamadsalah.dev)** · **[LinkedIn](https://www.linkedin.com/in/mohamad-salah-4a6ab93a9/)** · **[Email](mailto:MohamadSalah@tuta.io)**
 
 ### Selected projects
 
